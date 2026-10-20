@@ -1,121 +1,195 @@
-<h1 align="center">Hi, I'm Ahmad Nueirat <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"></h1>
+<a href="https://ahmadner.github.io/">
+  <img src="https://ahmadner.github.io/assets/img/og-image.jpg" width="100%" alt="Ahmad Nueirat — Full Stack Web Developer. Laravel, Grails, React, Bootstrap, PostgreSQL, Oracle, MySQL, Linux, Web security.">
+</a>
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F71E37&center=true&vCenter=true&width=600&lines=Full+Stack+Engineer;Laravel+%26+Livewire+Expert;Grails+Developer;Linux+%26+Network+Enthusiast" alt="Typing SVG" />
-  </a>
-</p>
+# Ahmad Nueirat
 
-<h3 align="center">Designing dependable platforms end‑to‑end — from backend architecture to polished user journeys.</h3>
+**Full Stack Web Developer · Ramallah, Palestine**
 
-<p align="center">
-  <a href="https://www.ahmadner.com" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAAHElEQVR42mNgGAWjYBSMglEwCkb9D1EMDAwMDAwGABYRAQm7s1ZVwAAAABJRU5ErkJggg==" /></a>
-  <a href="mailto:ahmadmnueirat@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://wa.me/972568397341" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
-</p>
+I build production-grade web applications with Laravel and the TALL stack — ***from schema to screen.***
 
----
+Over three years of building AI-integrated platforms, e-learning and booking systems, and enterprise telecom applications — owning each one from requirements and system design through implementation and deployment.
 
-### 🔭 Snapshot
-
-- 🚀 Shipping production systems for **UBS (Unique Beanies Solution)** with Laravel, Livewire, and Grails microservices.
-- 🌐 Freelancing on **Upwork** building multilingual dashboards, booking engines, and AI-assisted workflows.
-- 🛰️ Networking background (CCNA + Linux administration) → I handle infrastructure, security, and deployment.
-- 📍 Based in Ramallah, collaborating remotely with teams across MENA, Europe, and North America.
-
----
-
-### 💼 Experience Highlights
-
-- **Full Stack Engineer @ UBS** *(2023 → Present)*  
-  Architecting modular Laravel services, integrating payment gateways, and hardening Linux servers for 99.9% uptime.
-
-- **Senior Freelance Developer @ Upwork** *(2023 → Present)*  
-  Delivering turnkey products (Laravel, React, Grails) from discovery to deployment — with SLAs & CI/CD baked in.
-
-- **Programming & Network Manager** *(2019 → 2021)*  
-  Ran ISP-grade routing, VoIP services, and custom software integrations for local enterprises.
-
----
-
-### 🚀 Spotlight Projects
-
-| Project | Summary | Stack |
-| --- | --- | --- |
-| **Skin Analysis AI System** | API powering a mobile app that inspects facial images, generates GPT insights, and syncs multilingual care plans. | `Laravel 10` `OpenAI API` `Passport` `MySQL`
-| **U-Study Academy** | LMS for regional academies with tiered roles, exams, live sessions, and granular analytics. | `Laravel` `Bootstrap` `jQuery`
-| **Telegram AI Bot** | Secure bot that bridges Telegram users with ChatGPT, including moderation, billing, and audit logs. | `Laravel` `Telegram API` `ChatGPT API`
-| **Chalet Booking Platform** | High-conversion booking experience with real-time availability, payment orchestration, and admin KPIs. | `Laravel` `MySQL` `Linux`
-
-My Portfolio 👉 **[ahmadner.com](https://www.ahmadner.com)**
-
----
-
-### 🛠️ Tech Stack
-
-**Backend & Frameworks**  
 <p>
-  <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/livewire-%234E56A6.svg?style=for-the-badge&logo=livewire&logoColor=white" />
-  <img src="https://img.shields.io/badge/Groovy-%234298B8.svg?style=for-the-badge&logo=apachegroovy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Grails-%234298B8.svg?style=for-the-badge&logo=grails&logoColor=white" />
-  <img src="https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white" />
+  <a href="https://ahmadner.github.io/"><img src="https://img.shields.io/badge/Portfolio-ahmadner.github.io-FB923C?style=for-the-badge&labelColor=17171A" alt="Portfolio: ahmadner.github.io"></a>
+  <a href="https://ahmadner.github.io/assets/files/Ahmad-Nueirat-Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-FB923C?style=for-the-badge&labelColor=17171A" alt="Resume (PDF)"></a>
+  <a href="mailto:ahmadmnueirat@gmail.com"><img src="https://img.shields.io/badge/Email-ahmadmnueirat%40gmail.com-FB923C?style=for-the-badge&labelColor=17171A" alt="Email: ahmadmnueirat@gmail.com"></a>
+  <a href="https://wa.me/972568397341"><img src="https://img.shields.io/badge/WhatsApp-%2B972%2056--8397--341-FB923C?style=for-the-badge&labelColor=17171A" alt="WhatsApp: +972 56-8397-341"></a>
 </p>
 
-**Frontend**  
-<p>
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
-  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white" />
-  <img src="https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white" />
-</p>
-
-**DevOps, Database & Security**  
-<p>
-  <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/oracle-%23F80000.svg?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/ubuntu-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white" />
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white" />
-</p>
+| Currently | Core stack |
+| --- | --- |
+| Full Stack Developer at **UBS** | `Laravel` `Grails` `React` `Bootstrap` `PostgreSQL` `Oracle` `MySQL` `Linux: Ubuntu, Red Hat, Debian` `Web security` |
 
 ---
 
-### 📊 GitHub Stats
+## About
 
-<div align="center">
-  <a href="https://github.com/ahmadner">
-    <img src="https://streak-stats.demolab.com?user=ahmadner&theme=react&hide_border=true" alt="GitHub Streak" />
-  </a>
-</div>
-<br>
-<div align="center">
-  <a href="https://github.com/ahmadner">
-    <img src="https://github-readme-stats.vercel.app/api?username=ahmadner&show_icons=true&theme=react&hide_border=true&bg_color=20232a&icon_color=61dafb&text_color=ffffff&title_color=61dafb" height="180px" alt="GitHub Stats"/>
-  </a>
-  <a href="https://github.com/ahmadner">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadner&layout=compact&theme=react&hide_border=true&bg_color=20232a&icon_color=61dafb&text_color=ffffff&title_color=61dafb" height="180px" alt="Top Languages"/>
-  </a>
-</div>
+I'm a Full Stack Web Developer based in Ramallah, Palestine, with more than three years of experience building production web applications. I specialise in the TALL stack — Tailwind CSS, Alpine.js, Laravel and Livewire — together with Filament for admin interfaces.
+
+I take ownership of the full development lifecycle: analysing requirements, designing systems and database schemas, building clean RESTful APIs and responsive frontends, then deploying and maintaining them on Linux servers. My work spans AI-integrated platforms built on the OpenAI API, e-learning and booking systems, and enterprise telecom applications.
+
+I studied Programming and Network Management at Palestine Technical University – Kadoorie (PTUK), where I also earned a CCNA certification. That networking and systems background — server administration, Bash scripting and web security — shapes how I build: with performance, reliability and security in mind from the start.
+
+### How I work
+
+| | |
+| --- | --- |
+| **`/01` End-to-end ownership** | From requirements analysis and system design through implementation, deployment and maintenance. |
+| **`/02` Maintainable architecture** | Service layers, clear separation of concerns and solid OOP principles keep codebases easy to extend. |
+| **`/03` Performance & security** | Performance stays at the forefront, informed by hands-on knowledge of web security and ethical hacking. |
+| **`/04` Product-minded collaboration** | Turning business requirements into scalable solutions, with clear communication and thorough code reviews. |
 
 ---
 
-### 🤝 Let's Connect
+## Technical skills
 
-<p align="left">
-  <a href="https://www.ahmadner.com" target="_blank"><img src="https://img.shields.io/badge/Website-ahmadner.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="mailto:ahmadmnueirat@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://twitter.com/ahmadner_" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
-  <a href="https://fb.com/ahmadner0" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-  <a href="https://instagram.com/a7mad.ner" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-</p>
+Core stack in **bold**.
 
-<p align="center">
-  <a href="https://tryhackme.com/p/ahmadner" target="_blank">
-    <img src="https://tryhackme-badges.s3.amazonaws.com/ahmadner.png" alt="TryHackMe Badge" />
-  </a>
-</p>
+| Area | Technologies |
+| --- | --- |
+| **Backend & APIs** | **Laravel** · **Grails** · Livewire · Filament · RESTful APIs · Laravel Passport · Laravel Socialite |
+| **Frontend** | **React** · **Bootstrap** · Tailwind CSS · Alpine.js · jQuery · Ajax |
+| **Languages** | PHP · JavaScript · Python · Groovy · C++ · Bash · HTML · CSS |
+| **Databases** | **PostgreSQL** · **Oracle Database** · **MySQL** |
+| **DevOps & servers** | **Linux: Ubuntu, Red Hat, Debian** · Windows Server · Docker · Nginx · Apache · Tomcat · Microsoft IIS · VMware |
+| **Tools & integrations** | Git · Postman · OpenAI API · Telegram Bot API · Apache Kafka · XAMPP |
+| **Networking & security** | **Web security** · CCNA · Network management · Ethical hacking |
+
+---
+
+## Professional experience
+
+Employment and freelance work. Personal and client projects are listed separately under [Featured projects](#featured-projects).
+
+### Full Stack Developer — UBS (Unique Beanies Solution)
+`Sep 2023 – Present` · Employment · Al-Masyoun, Ramallah
+
+- Engineer and maintain multiple full-stack enterprise web applications in a fast-paced software company.
+- Own features end to end — from database schema design and API development to front-end implementation and server deployment.
+- Work closely with stakeholders to translate business requirements into scalable, maintainable technical solutions.
+- Uphold code quality through thorough code reviews and adherence to best practices.
+
+### Software Developer — Telecommunications company, with UBS
+`2023 – Present` · Enterprise engagement · Ramallah
+
+- Design, develop and maintain enterprise-level telecom web applications with a focus on scalability, performance and high availability.
+- Contribute across multiple system modules, improving user-facing workflows and optimising backend data-processing pipelines.
+- Collaborate with cross-functional teams on service integration for critical business operations that handle high volumes of daily transactions.
+
+### Full Stack Developer — Upwork
+`Sep 2022 – Present` · Freelance · Remote
+
+- Deliver end-to-end web solutions for international clients across e-learning, hospitality and service platforms.
+- Manage the complete project lifecycle — requirements gathering, system architecture, development, testing and deployment.
+- Meet tight deadlines while keeping client communication clear and consistent.
+
+---
+
+## Featured projects
+
+Selected work across AI integration, e-learning, hospitality and academic platforms.
+
+### Skin Analysis Backend System
+`AI integration` · Ongoing
+
+A production-ready Laravel 10 backend for a mobile skin analysis app running on Android POS devices in kiosk mode. It analyses user-submitted facial images with the OpenAI GPT API and returns personalised skin insights in Arabic or English.
+
+- GPT-powered analysis engine with personalised recommendations
+- Secure authentication with Laravel Passport, plus Google and Facebook sign-in via Socialite
+- Bilingual Arabic/English responses over a RESTful API
+- Service-layer architecture for a clean separation of concerns
+- Ubuntu-hosted backend serving a Flutter frontend on kiosk-mode POS devices
+
+```mermaid
+flowchart LR
+  client["<b>Flutter app</b><br/>Android POS · kiosk mode"] --> api["<b>Laravel 10 REST API</b><br/>Passport · Socialite · service layer"]
+  api --> ai["<b>OpenAI GPT</b><br/>Image-based insights"]
+  api --> db["<b>MySQL</b><br/>Ubuntu server"]
+```
+
+**Stack:** `Laravel 10` `OpenAI GPT API` `Laravel Passport` `Laravel Socialite` `MySQL` `Ubuntu` `Flutter`
+
+### U-Study Academy
+`Full stack` · Sep 2024
+
+An educational platform for a Palestinian academy, connecting students with specialised learning programs. A multi-role dashboard serves administrators, instructors and students, covering course management, enrolment tracking and content delivery.
+
+- Role-based access for administrators, instructors and students
+- Dynamic course creation and enrolment management
+- Ajax-driven interactions for a smooth, responsive experience
+- Admin panel for content moderation and reporting
+
+**Stack:** `Laravel` `jQuery` `Ajax` `Bootstrap` `MySQL` `Ubuntu`
+
+### Chalets Booking Platform
+`Full stack` · Aug 2024
+
+A premium chalet booking platform with a seamless, mobile-first reservation experience. Guests check availability and book securely, while property owners manage listings, reservations and inquiries from their own dashboard.
+
+- Real-time availability calendar with booking-conflict prevention
+- Secure reservation flow with confirmations and notifications
+- Owner dashboard for listings, bookings and customer inquiries
+- Mobile-first responsive UI with Ajax interactions
+
+**Stack:** `Laravel` `jQuery` `Ajax` `Bootstrap` `JavaScript` `MySQL` `Ubuntu`
+
+### Telegram AI Assistant Bot
+`AI integration` · Jan 2022
+
+A conversational Telegram bot powered by the OpenAI ChatGPT API on a Laravel backend. Its webhook-based architecture answers natural-language questions in real time with context-aware replies.
+
+- Natural-language understanding powered by OpenAI ChatGPT
+- Webhook-based architecture for real-time, low-latency responses
+- Extensible command framework for modular new features
+- Conversation context persisted in MySQL
+
+**Stack:** `Laravel` `Telegram Bot API` `OpenAI ChatGPT API` `MySQL` `Ubuntu`
+
+### UFQ-Study — University Book Library
+`Full stack` · Jan 2021
+
+A student-focused platform for searching, uploading and downloading university textbooks and academic resources, with an admin panel that reviews content before it is published.
+
+- Full-text book search with category and subject filtering
+- Secure registration and role-based access control
+- Admin moderation panel for content review and approval
+- Responsive Bootstrap UI designed for students
+
+**Stack:** `PHP` `MySQL` `Bootstrap` `JavaScript` `CSS` `Ubuntu`
+
+---
+
+## Education & certifications
+
+| | Qualification | Institution | Date |
+| --- | --- | --- | --- |
+| Education | **Programming & Network Management** | Palestine Technical University – Kadoorie (PTUK) | 2019 – 2021 |
+| Certification | **CCNA Networking Certification** | Palestine Technical University – Kadoorie (PTUK) | 2019 – 2021 |
+| Examination | **Comprehensive Exam (Shamel)** | Palestine Technical University – Kadoorie (PTUK) | Feb 2021 |
+| Professional training | **Time Management, Project Management, Branding & Communication Skills** | Hassib Sabbagh Center & Arab American University (AAUP) | Aug 2023 |
+
+---
+
+## Resume
+
+Experience, projects, education and competencies — the complete overview in a single PDF.
+
+**[Download resume (PDF · 5 pages · 172 KB)](https://ahmadner.github.io/assets/files/Ahmad-Nueirat-Resume.pdf)**
+
+---
+
+## Contact
+
+### Have a project in mind? *Let's talk.*
+
+The quickest way to reach me is email or WhatsApp.
+
+| | |
+| --- | --- |
+| **Email** | [ahmadmnueirat@gmail.com](mailto:ahmadmnueirat@gmail.com) |
+| **WhatsApp** | [+972 56-8397-341](https://wa.me/972568397341) |
+| **Portfolio** | [ahmadner.github.io](https://ahmadner.github.io/) |
+| **Location** | Ramallah, Palestine |
+
+<sub>© 2026 Ahmad Nueirat · Full Stack Web Developer · This profile mirrors my portfolio at <a href="https://ahmadner.github.io/">ahmadner.github.io</a>.</sub>
